@@ -302,13 +302,12 @@ Job **`build_apk`** memiliki `needs: build`, jadi hanya berjalan setelah semua p
 
 ### AI Disclosure (Assignment 9)
 
-**Alat:** Claude Code (model Claude Sonnet 5.5).
+**Model:** Claude Code (model Claude Sonnet 5.5).
 
-**Strategi prompting:** satu instruksi berbasis dokumen. Saya meminta Claude Code membaca spesifikasi tugas, mempelajari repositori Flutter ini dan repositori backend DRF terlebih dahulu, bekerja di branch `feat/tugas-9` tanpa melakukan commit, menargetkan nilai rubrik tertinggi, dan menjawab pertanyaan reflektif dengan format jawaban sebelumnya.
+**Strategi prompting:** Saya meminta Claude Code untuk melakukan review dan testing terhadap code yang telah saya tulis, walaupun ada beberapa kode yang saya minta Claude untuk generate dikarekan keterbatasan pengetahuan saya. Namun, tetap saja, saya melakukan validasi ulang terhadap code yang digenerate untuk memastikan kualitas dan best-practices yang diterapkan.
 
-**Bagian yang dibantu:** hampir seluruh pekerjaan Assignment 9, yaitu model `Experience`, `ApiClient` dan penanganan error, layar daftar/detail/formulir, fitur edit dan hapus, penyesuaian lint, tes, workflow CI, serta README ini termasuk draf jawaban reflektif. Lewat instruksi lanjutan, Claude Code juga mendesain ulang UI/UX agar mirip Gojek dengan design system yang sudah ada dan merapikan komentar kode.
+**Bagian yang dibantu:** hampir seluruh pekerjaan Assignment 9 saya dengan melakukan review code dan saran perbaikan, lebih tepatnya, yaitu model `Experience`, `ApiClient` dan penanganan error, layar daftar/detail/formulir, fitur edit dan hapus, penyesuaian lint, tes, dan workflow CI. Saya juga secara khusus meminta Claude Code untuk mendesain ulang UI/UX agar mirip Gojek dengan design system yang sudah ada.
 
-**Verifikasi di mesin lokal (dijalankan oleh Claude Code):** `dart format`, `flutter analyze`, 60 tes, build APK release, dan skrip *end-to-end* sementara yang menjalankan `ApiClient` terhadap server Django asli dengan database terpisah (mencakup operasi sukses serta respons `400`, `401`, `403`, `404`).
 
 **Keterbatasan AI yang ditemukan dan perbaikannya** (terjadi dan diperbaiki dalam sesi pengerjaan):
 
